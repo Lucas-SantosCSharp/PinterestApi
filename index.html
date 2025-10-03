@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gerenciar Imagens</h1>
+
+    <div class="box">
+        <h2>Cadastrar Imagem</h2>
+        <input type="text" id="descricao" placeholder="Descrição">
+        <input type="text" id="url" placeholder="URL da Imagem">
+        <button onclick="cadastrarImagem()">Cadastrar</button>
+    </div>
+
+    <div class="box">
+        <h2>Buscar Imagem por ID</h2>
+        <input type="number" id="buscarId" placeholder="Digite o ID">
+        <button onclick="buscarImagem()">Buscar</button>
+        <pre id="resultadoBusca"></pre>
+    </div>
+
+    <div class="box">
+        <h2>Atualizar Imagem</h2>
+        <input type="number" id="atualizarId" placeholder="ID da Imagem">
+        <input type="text" id="novaDescricao" placeholder="Nova Descrição">
+        <input type="text" id="novaUrl" placeholder="Nova URL">
+        <button onclick="atualizarImagem()">Atualizar</button>
+    </div>
+
+    <div class="box">
+        <h2>Deletar Imagem</h2>
+        <input type="number" id="deletarId" placeholder="ID da Imagem">
+        <button onclick="deletarImagem()">Deletar</button>
+    </div>
+
+    <div class="box">
+        <h2>Galeria de Imagens</h2>
+        <button onclick="listarImagens()">Carregar Galeria</button>
+        <div id="galeria" class="galeria"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
